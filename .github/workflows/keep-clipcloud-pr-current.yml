@@ -5,7 +5,7 @@ name: Keep ClipCloud PR current
 
 on:
   schedule:
-    - cron: "4/15 * * * *"
+    - cron: "7,22,37,52 * * * *"
   # The inputs are for a trial run on another branch.
   workflow_dispatch:
     inputs:
